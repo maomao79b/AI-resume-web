@@ -1,0 +1,22 @@
+# Node
+node_modules/
+.next/
+*.log
+pnpm-lock.yaml
+yarn.lock
+
+# Java/Maven
+**/target/
+**/.mvn/
+**/.idea/
+**/.classpath
+**/.project
+**/.settings
+
+# Docker
+.env
+.env.*
+*.env
+
+# OS
+.DS_Store
